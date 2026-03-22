@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 56">
+  <!-- Glow behind cage -->
+  <ellipse cx="24" cy="28" rx="20" ry="24" fill="#fde68a" opacity="0.15"/>
+  <!-- Princess inside (simplified, sad) -->
+  <!-- Hair -->
+  <ellipse cx="24" cy="22" rx="9"  ry="8"  fill="#f8d84a"/>
+  <!-- Face -->
+  <ellipse cx="24" cy="26" rx="8"  ry="7"  fill="#fde8d0"/>
+  <!-- Eyes (sad) -->
+  <circle cx="21" cy="25" r="1.8" fill="#7c3aed"/>
+  <circle cx="27" cy="25" r="1.8" fill="#7c3aed"/>
+  <circle cx="21" cy="25" r="0.9" fill="#1e1b4b"/>
+  <circle cx="27" cy="25" r="0.9" fill="#1e1b4b"/>
+  <!-- Sad brows -->
+  <path d="M19 22.5 Q21 21.5 23 22.5" stroke="#1e1b4b" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <path d="M25 22.5 Q27 21.5 29 22.5" stroke="#1e1b4b" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+  <!-- Blush -->
+  <ellipse cx="18" cy="27" rx="2.5" ry="1.5" fill="#fda4af" opacity="0.5"/>
+  <ellipse cx="30" cy="27" rx="2.5" ry="1.5" fill="#fda4af" opacity="0.5"/>
+  <!-- Sad mouth -->
+  <path d="M21.5 29.5 Q24 27.5 26.5 29.5" stroke="#e879f9" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <!-- Tear -->
+  <ellipse cx="19.5" cy="29" rx="1" ry="1.5" fill="#bae6fd" opacity="0.8"/>
+  <!-- Dress peek -->
+  <path d="M16 33 L14 42 L34 42 L32 33 Q28 30 24 30 Q20 30 16 33 Z" fill="#e879f9"/>
+  <!-- Cage bars (drawn on top) -->
+  <rect x="4"  y="2"  width="3" height="52" rx="1.5" fill="#92400e"/>
+  <rect x="14" y="2"  width="3" height="52" rx="1.5" fill="#92400e"/>
+  <rect x="24" y="2"  width="3" height="52" rx="1.5" fill="#92400e"/>
+  <rect x="34" y="2"  width="3" height="52" rx="1.5" fill="#92400e"/>
+  <rect x="41" y="2"  width="3" height="52" rx="1.5" fill="#92400e"/>
+  <!-- Cage top bar -->
+  <rect x="2"  y="2"  width="44" height="4"  rx="2" fill="#78350f"/>
+  <!-- Cage top knob -->
+  <circle cx="24" cy="2" r="4" fill="#78350f"/>
+  <circle cx="24" cy="2" r="2" fill="#a16207"/>
+  <!-- Cage bottom bar -->
+  <rect x="2"  y="50" width="44" height="4"  rx="2" fill="#78350f"/>
+  <!-- Lock -->
+  <rect x="20" y="36" width="8" height="6" rx="2" fill="#fbbf24"/>
+  <path d="M21 36 Q21 33 24 33 Q27 33 27 36" stroke="#92400e" stroke-width="1.5" fill="none"/>
+  <!-- Bar shines -->
+  <rect x="5"  y="4"  width="1" height="16" rx="0.5" fill="white" opacity="0.25"/>
+  <rect x="15" y="4"  width="1" height="16" rx="0.5" fill="white" opacity="0.25"/>
+  <rect x="25" y="4"  width="1" height="16" rx="0.5" fill="white" opacity="0.25"/>
+</svg>

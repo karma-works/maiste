@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Body -->
+  <ellipse cx="24" cy="36" rx="13" ry="10" fill="white" stroke="#f0d0e8" stroke-width="0.6"/>
+  <!-- Belly -->
+  <ellipse cx="24" cy="38" rx="7" ry="6" fill="#fdf2f8"/>
+  <!-- Head -->
+  <rect x="8" y="10" width="32" height="26" rx="13" fill="white" stroke="#f0d0e8" stroke-width="0.6"/>
+  <!-- Ears -->
+  <polygon points="10,18  8,4  20,13" fill="white" stroke="#f0d0e8" stroke-width="0.6"/>
+  <polygon points="38,18 40,4  28,13" fill="white" stroke="#f0d0e8" stroke-width="0.6"/>
+  <!-- Inner ears -->
+  <polygon points="11,17 10,7  18,13" fill="#fda4af"/>
+  <polygon points="37,17 38,7  30,13" fill="#fda4af"/>
+  <!-- Eyes -->
+  <circle cx="19" cy="22" r="2.8" fill="#1e1b4b"/>
+  <circle cx="29" cy="22" r="2.8" fill="#1e1b4b"/>
+  <circle cx="19.9" cy="21" r="1.1" fill="white"/>
+  <circle cx="29.9" cy="21" r="1.1" fill="white"/>
+  <!-- Nose -->
+  <ellipse cx="24" cy="27" rx="1.5" ry="1" fill="#f9a8d4"/>
+  <!-- Whiskers -->
+  <line x1="26" y1="26.5" x2="35" y2="24.5" stroke="#d1d5db" stroke-width="0.7"/>
+  <line x1="26" y1="27.5" x2="35" y2="29"   stroke="#d1d5db" stroke-width="0.7"/>
+  <line x1="22" y1="26.5" x2="13" y2="24.5" stroke="#d1d5db" stroke-width="0.7"/>
+  <line x1="22" y1="27.5" x2="13" y2="29"   stroke="#d1d5db" stroke-width="0.7"/>
+  <!-- Blush -->
+  <ellipse cx="13.5" cy="25.5" rx="4" ry="2.5" fill="#fda4af" opacity="0.4"/>
+  <ellipse cx="34.5" cy="25.5" rx="4" ry="2.5" fill="#fda4af" opacity="0.4"/>
+  <!-- Bow (top right) -->
+  <g transform="translate(33,10)">
+    <ellipse cx="-4.5" cy="0" rx="5.5" ry="4" fill="#e879f9" transform="rotate(-15,-4.5,0)"/>
+    <ellipse cx=" 4.5" cy="0" rx="5.5" ry="4" fill="#e879f9" transform="rotate( 15, 4.5,0)"/>
+    <ellipse cx="-2.5" cy="-1" rx="2.5" ry="1.8" fill="#f0abfc" opacity="0.55" transform="rotate(-15,-2.5,-1)"/>
+    <ellipse cx=" 2.5" cy="-1" rx="2.5" ry="1.8" fill="#f0abfc" opacity="0.55" transform="rotate( 15, 2.5,-1)"/>
+    <circle cx="0" cy="0" r="2.8" fill="#c026d3"/>
+    <circle cx="0" cy="-1" r="1" fill="#e879f9"/>
+  </g>
+</svg>

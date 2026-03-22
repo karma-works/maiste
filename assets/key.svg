@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 28">
+  <!-- Glow -->
+  <circle cx="11" cy="11" r="11" fill="#fde68a" opacity="0.35"/>
+  <!-- Key ring -->
+  <circle cx="11" cy="11" r="9"   fill="#fbbf24" stroke="#d97706" stroke-width="1.5"/>
+  <circle cx="11" cy="11" r="5.5" fill="#fde68a"/>
+  <circle cx="11" cy="11" r="3"   fill="#fbbf24"/>
+  <!-- Heart gem in ring -->
+  <path d="M11 8.5 C11 8.5 9 7 9 9 C9 11 11 12.5 11 12.5 C11 12.5 13 11 13 9 C13 7 11 8.5 11 8.5 Z" fill="#f9a8d4"/>
+  <!-- Key shaft -->
+  <rect x="18" y="9" width="20" height="4" rx="2" fill="#fbbf24" stroke="#d97706" stroke-width="0.8"/>
+  <!-- Key teeth -->
+  <rect x="26" y="13" width="3" height="5" rx="1" fill="#fbbf24" stroke="#d97706" stroke-width="0.8"/>
+  <rect x="32" y="13" width="3" height="4" rx="1" fill="#fbbf24" stroke="#d97706" stroke-width="0.8"/>
+  <!-- Shine on ring -->
+  <path d="M7 7 Q9 5 13 7" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <!-- Sparkle -->
+  <line x1="36" y1="2"  x2="36" y2="7"  stroke="#fde68a" stroke-width="1"/>
+  <line x1="33.5" y1="4.5" x2="38.5" y2="4.5" stroke="#fde68a" stroke-width="1"/>
+</svg>
