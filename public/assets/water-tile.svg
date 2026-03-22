@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Deep water -->
+  <rect x="0" y="0" width="64" height="64" fill="#38bdf8"/>
+  <!-- Wave layers -->
+  <path d="M0 18 Q8 12 16 18 Q24 24 32 18 Q40 12 48 18 Q56 24 64 18 L64 26 Q56 32 48 26 Q40 20 32 26 Q24 32 16 26 Q8 20 0 26 Z" fill="#7dd3fc" opacity="0.5"/>
+  <path d="M0 36 Q8 30 16 36 Q24 42 32 36 Q40 30 48 36 Q56 42 64 36 L64 44 Q56 50 48 44 Q40 38 32 44 Q24 50 16 44 Q8 38 0 44 Z" fill="#7dd3fc" opacity="0.5"/>
+  <!-- Surface shimmer -->
+  <ellipse cx="16" cy="10" rx="8"  ry="2"  fill="#e0f2fe" opacity="0.4"/>
+  <ellipse cx="50" cy="28" rx="7"  ry="1.5" fill="#e0f2fe" opacity="0.35"/>
+  <ellipse cx="30" cy="50" rx="10" ry="2"  fill="#e0f2fe" opacity="0.35"/>
+  <!-- Sparkles on water -->
+  <line x1="10" y1="24" x2="10" y2="29" stroke="white" stroke-width="1.2" opacity="0.5"/>
+  <line x1="7.5" y1="26.5" x2="12.5" y2="26.5" stroke="white" stroke-width="1.2" opacity="0.5"/>
+  <line x1="46" y1="8"  x2="46" y2="13" stroke="white" stroke-width="1.2" opacity="0.5"/>
+  <line x1="43.5" y1="10.5" x2="48.5" y2="10.5" stroke="white" stroke-width="1.2" opacity="0.5"/>
+  <line x1="56" y1="48" x2="56" y2="53" stroke="white" stroke-width="1"   opacity="0.45"/>
+  <line x1="53.5" y1="50.5" x2="58.5" y2="50.5" stroke="white" stroke-width="1" opacity="0.45"/>
+  <!-- Small bubble circles -->
+  <circle cx="24" cy="56" r="2"   fill="none" stroke="white" stroke-width="0.8" opacity="0.4"/>
+  <circle cx="38" cy="14" r="1.5" fill="none" stroke="white" stroke-width="0.8" opacity="0.4"/>
+</svg>

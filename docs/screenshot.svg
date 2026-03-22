@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#fdf4ff"/>
+      <stop offset="60%"  stop-color="#fce7f3"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
+    </linearGradient>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect x="0" y="0" width="1280" height="720" fill="url(#skyGrad)"/>
+
+  <!-- Clouds -->
+  <g opacity="0.8">
+    <ellipse cx="150" cy="80"  rx="70"  ry="35" fill="white"/>
+    <ellipse cx="200" cy="65"  rx="55"  ry="30" fill="white"/>
+    <ellipse cx="100" cy="72"  rx="45"  ry="28" fill="white"/>
+    <ellipse cx="600" cy="60"  rx="80"  ry="32" fill="white"/>
+    <ellipse cx="660" cy="48"  rx="60"  ry="28" fill="white"/>
+    <ellipse cx="540" cy="55"  rx="50"  ry="26" fill="white"/>
+    <ellipse cx="1050" cy="90" rx="90"  ry="38" fill="white"/>
+    <ellipse cx="1110" cy="70" rx="65"  ry="30" fill="white"/>
+    <ellipse cx="990"  cy="80" rx="55"  ry="28" fill="white"/>
+  </g>
+
+  <!-- Ground meadow -->
+  <rect x="0" y="480" width="800" height="240" fill="#86efac"/>
+  <!-- Ground texture blobs -->
+  <ellipse cx="100" cy="500" rx="60" ry="20" fill="#4ade80" opacity="0.3"/>
+  <ellipse cx="380" cy="510" rx="80" ry="22" fill="#4ade80" opacity="0.25"/>
+  <ellipse cx="650" cy="495" rx="50" ry="18" fill="#bbf7d0" opacity="0.3"/>
+
+  <!-- Water (right side) -->
+  <rect x="780" y="200" width="500" height="520" fill="url(#waterGrad)"/>
+  <!-- Waves -->
+  <path d="M780 260 Q820 250 860 260 Q900 270 940 260 Q980 250 1020 260 Q1060 270 1100 260 Q1140 250 1180 260 Q1220 270 1260 260 L1260 280 Q1220 290 1180 280 Q1140 270 1100 280 Q1060 290 1020 280 Q980 270 940 280 Q900 290 860 280 Q820 270 780 280 Z" fill="#93c5fd" opacity="0.5"/>
+  <path d="M780 360 Q830 350 880 360 Q930 370 980 360 Q1030 350 1080 360 Q1130 370 1180 360 Q1230 350 1280 360 L1280 380 Q1230 390 1180 380 Q1130 370 1080 380 Q1030 390 980 380 Q930 370 880 380 Q830 390 780 380 Z" fill="#93c5fd" opacity="0.4"/>
+  <!-- Water sparkles -->
+  <line x1="850"  y1="310" x2="850"  y2="320" stroke="white" stroke-width="2" opacity="0.6"/>
+  <line x1="845"  y1="315" x2="855"  y2="315" stroke="white" stroke-width="2" opacity="0.6"/>
+  <line x1="1050" y1="420" x2="1050" y2="430" stroke="white" stroke-width="2" opacity="0.5"/>
+  <line x1="1045" y1="425" x2="1055" y2="425" stroke="white" stroke-width="2" opacity="0.5"/>
+  <line x1="1180" y1="300" x2="1180" y2="310" stroke="white" stroke-width="2" opacity="0.5"/>
+  <line x1="1175" y1="305" x2="1185" y2="305" stroke="white" stroke-width="2" opacity="0.5"/>
+
+  <!-- Road band -->
+  <rect x="0" y="440" width="800" height="80" fill="#d4c5a9"/>
+  <rect x="0" y="474" width="800" height="12" fill="#fde68a" stroke-dasharray="40 20"/>
+  <!-- Road dashes -->
+  <rect x="60"  y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="160" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="260" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="360" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="460" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="560" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+  <rect x="660" y="474" width="40" height="12" rx="3" fill="white" opacity="0.6"/>
+
+  <!-- Castle (top-left) -->
+  <!-- Castle base wall -->
+  <rect x="20" y="200" width="340" height="280" fill="#ddd6fe"/>
+  <!-- Castle towers -->
+  <rect x="10"  y="140" width="90"  height="280" fill="#c4b5fd"/>
+  <rect x="260" y="155" width="90"  height="265" fill="#c4b5fd"/>
+  <!-- Tower battlements -->
+  <rect x="10"  y="130" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="32"  y="130" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="54"  y="130" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="76"  y="130" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="260" y="145" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="282" y="145" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="304" y="145" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <rect x="326" y="145" width="16" height="18" rx="3" fill="#a78bfa"/>
+  <!-- Main wall battlements -->
+  <rect x="20"  y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="50"  y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="80"  y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="110" y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="140" y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="170" y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="200" y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <rect x="230" y="190" width="20" height="18" rx="3" fill="#c4b5fd"/>
+  <!-- Tower flags -->
+  <line x1="55"  y1="80"  x2="55"  y2="135" stroke="#92400e" stroke-width="3"/>
+  <path d="M55 80 L90 92 L55 105 Z" fill="#e879f9"/>
+  <line x1="305" y1="95"  x2="305" y2="148" stroke="#92400e" stroke-width="3"/>
+  <path d="M305 95 L340 107 L305 120 Z" fill="#e879f9"/>
+  <!-- Castle windows -->
+  <rect x="140" y="240" width="80" height="120" rx="40" fill="#1d4ed8" opacity="0.4"/>
+  <rect x="145" y="245" width="70" height="110" rx="35" fill="#bae6fd" opacity="0.5"/>
+  <rect x="30"  y="230" width="40" height="50"  rx="8"  fill="#bae6fd" opacity="0.4"/>
+  <rect x="280" y="240" width="40" height="50"  rx="8"  fill="#bae6fd" opacity="0.4"/>
+  <!-- Castle shimmer -->
+  <rect x="22"  y="202" width="6" height="60" rx="3" fill="white" opacity="0.15"/>
+  <rect x="262" y="157" width="6" height="60" rx="3" fill="white" opacity="0.15"/>
+
+  <!-- SHIP on water -->
+  <g transform="translate(880, 260)">
+    <!-- Hull -->
+    <path d="M-100 40 Q-95 65 -80 70 L80 70 Q95 65 100 40 Z" fill="#3b82f6"/>
+    <path d="M-90 44 Q-80 60 -60 66 L-40 66 Q-60 58 -74 44 Z" fill="#60a5fa" opacity="0.4"/>
+    <path d="M-95 52 Q30 60 105 52" stroke="#1d4ed8" stroke-width="4" fill="none"/>
+    <!-- Deck -->
+    <rect x="-90" y="28" width="180" height="16" rx="6" fill="#fde68a"/>
+    <rect x="-88" y="26" width="176" height="4" rx="2" fill="#fbbf24"/>
+    <!-- Mast -->
+    <rect x="-4" y="-90" width="8" height="128" rx="3" fill="#92400e"/>
+    <!-- Sail -->
+    <path d="M4 -86 L4 32 L90 -20 Z" fill="white" opacity="0.92"/>
+    <path d="M4 -86 L4 32 L90 -20 Z" fill="#e879f9" opacity="0.3"/>
+    <line x1="4" y1="-60" x2="76" y2="-8"  stroke="#c026d3" stroke-width="1.2" opacity="0.35"/>
+    <line x1="4" y1="-20" x2="74" y2="10"  stroke="#c026d3" stroke-width="1.2" opacity="0.35"/>
+    <!-- Flag -->
+    <path d="M-4 -90 L-4 -76 L-28 -83 Z" fill="#e879f9"/>
+    <!-- Portholes -->
+    <circle cx="-50" cy="36" r="10" fill="#bae6fd" stroke="#93c5fd" stroke-width="2"/>
+    <circle cx="-50" cy="36" r="6"  fill="#e0f2fe"/>
+    <circle cx="-48" cy="34" r="2.5" fill="white" opacity="0.7"/>
+    <circle cx="40"  cy="36" r="10" fill="#bae6fd" stroke="#93c5fd" stroke-width="2"/>
+    <circle cx="40"  cy="36" r="6"  fill="#e0f2fe"/>
+    <circle cx="42"  cy="34" r="2.5" fill="white" opacity="0.7"/>
+    <!-- Star on sail -->
+    <polygon points="68,-32 69,−28 73,-28 70,-25 71,-21 68,-24 65,-21 66,-25 63,-28 67,-28" fill="#fbbf24" opacity="0.85"/>
+  </g>
+
+  <!-- CAR on road -->
+  <g transform="translate(500, 430)">
+    <!-- Shadow -->
+    <ellipse cx="0" cy="56" rx="75" ry="6" fill="#00000018"/>
+    <!-- Body lower -->
+    <rect x="-80" y="0" width="160" height="40" rx="16" fill="#fbbf24"/>
+    <!-- Cabin -->
+    <rect x="-56" y="-24" width="112" height="32" rx="14" fill="#fde68a"/>
+    <!-- Windows -->
+    <rect x="-50" y="-22" width="42" height="24" rx="8" fill="#bae6fd"/>
+    <rect x="8"   y="-22" width="42" height="24" rx="8" fill="#bae6fd"/>
+    <rect x="-46" y="-20" width="14" height="10" rx="4" fill="white" opacity="0.65"/>
+    <rect x="12"  y="-20" width="14" height="10" rx="4" fill="white" opacity="0.65"/>
+    <!-- Headlight -->
+    <circle cx="76" cy="12" r="9" fill="#fef9c3"/>
+    <circle cx="76" cy="12" r="5" fill="#fef08a"/>
+    <!-- Smile -->
+    <path d="M66 26 Q76 33 86 26" stroke="#d97706" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Stripe -->
+    <rect x="-80" y="14" width="160" height="8" rx="3" fill="#f59e0b" opacity="0.4"/>
+    <!-- Wheels -->
+    <circle cx="-48" cy="48" r="18" fill="#1f2937"/>
+    <circle cx=" 48" cy="48" r="18" fill="#1f2937"/>
+    <circle cx="-48" cy="48" r="11" fill="#4b5563"/>
+    <circle cx=" 48" cy="48" r="11" fill="#4b5563"/>
+    <circle cx="-48" cy="48" r="5"  fill="#9ca3af"/>
+    <circle cx=" 48" cy="48" r="5"  fill="#9ca3af"/>
+    <!-- Star -->
+    <polygon points="0,8 0.9,11 4,11 1.4,13 2.4,16 0,14.2 -2.4,16 -1.4,13 -4,11 -0.9,11" fill="#f9a8d4"/>
+  </g>
+
+  <!-- Princess player (on road near car) -->
+  <g transform="translate(680, 390) scale(1.5)">
+    <ellipse cx="0" cy="-10" rx="14" ry="13" fill="#f8d84a"/>
+    <ellipse cx="-12" cy="-4" rx="5"  ry="10" fill="#f8d84a"/>
+    <ellipse cx=" 12" cy="-4" rx="5"  ry="10" fill="#f8d84a"/>
+    <path d="M-14 -16 L-12 -24 L-8 -19 L0 -27 L8 -19 L12 -24 L14 -16 Z" fill="#fbbf24"/>
+    <circle cx="0"   cy="-24" r="2.5" fill="#f9a8d4"/>
+    <circle cx="-10" cy="-19" r="1.5" fill="#c4b5fd"/>
+    <circle cx=" 10" cy="-19" r="1.5" fill="#c4b5fd"/>
+    <ellipse cx="0"  cy="-8"  rx="12" ry="11" fill="#fde8d0"/>
+    <ellipse cx="-5" cy="-9"  rx="3.5" ry="4" fill="white"/>
+    <ellipse cx=" 5" cy="-9"  rx="3.5" ry="4" fill="white"/>
+    <circle cx="-5"  cy="-8"  r="2.5" fill="#7c3aed"/>
+    <circle cx=" 5"  cy="-8"  r="2.5" fill="#7c3aed"/>
+    <circle cx="-5"  cy="-8"  r="1.2" fill="#1e1b4b"/>
+    <circle cx=" 5"  cy="-8"  r="1.2" fill="#1e1b4b"/>
+    <circle cx="-4.2" cy="-9.2" r="0.9" fill="white"/>
+    <circle cx=" 5.8" cy="-9.2" r="0.9" fill="white"/>
+    <ellipse cx="-9" cy="-5" rx="3" ry="2" fill="#fda4af" opacity="0.5"/>
+    <ellipse cx=" 9" cy="-5" rx="3" ry="2" fill="#fda4af" opacity="0.5"/>
+    <path d="M-3 -3 Q0 0 3 -3" stroke="#e879f9" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <rect x="-3" y="1" width="6" height="4" rx="2" fill="#fcd9a8"/>
+    <path d="M-12 4 L-16 26 L16 26 L12 4 Q6 0 0 0 Q-6 0 -12 4 Z" fill="#e879f9"/>
+    <rect x="-8" y="2" width="16" height="5" rx="2.5" fill="#c026d3"/>
+    <circle cx="0" cy="4.5" r="2.5" fill="#fbbf24"/>
+    <ellipse cx="-15" cy="10" rx="4" ry="7" fill="#e879f9"/>
+    <ellipse cx=" 15" cy="10" rx="4" ry="7" fill="#e879f9"/>
+  </g>
+
+  <!-- Trapped princess (in meadow) -->
+  <g transform="translate(300, 380)">
+    <!-- Glow -->
+    <ellipse cx="0" cy="0" rx="35" ry="40" fill="#fde68a" opacity="0.2"/>
+    <!-- Cage bars -->
+    <rect x="-28" y="-45" width="8"  height="86" rx="4" fill="#92400e"/>
+    <rect x="-12" y="-45" width="8"  height="86" rx="4" fill="#92400e"/>
+    <rect x="  4" y="-45" width="8"  height="86" rx="4" fill="#92400e"/>
+    <rect x=" 20" y="-45" width="8"  height="86" rx="4" fill="#92400e"/>
+    <rect x="-30" y="-45" width="60" height="8"  rx="4" fill="#78350f"/>
+    <rect x="-30" y=" 36" width="60" height="8"  rx="4" fill="#78350f"/>
+    <circle cx="0" cy="-45" r="7" fill="#78350f"/>
+    <circle cx="0" cy="-45" r="4" fill="#a16207"/>
+    <!-- Mini princess inside -->
+    <ellipse cx="0" cy="-16" rx="14" ry="13" fill="#f8d84a"/>
+    <ellipse cx="0" cy="-10" rx="11" ry="10" fill="#fde8d0"/>
+    <circle cx="-4" cy="-11" r="2.5" fill="#7c3aed"/>
+    <circle cx=" 4" cy="-11" r="2.5" fill="#7c3aed"/>
+    <circle cx="-4" cy="-11" r="1.2" fill="#1e1b4b"/>
+    <circle cx=" 4" cy="-11" r="1.2" fill="#1e1b4b"/>
+    <path d="M-3 -5 Q0 -8 3 -5" stroke="#e879f9" stroke-width="1" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-8" cy="-7" rx="3" ry="2" fill="#fda4af" opacity="0.5"/>
+    <ellipse cx=" 8" cy="-7" rx="3" ry="2" fill="#fda4af" opacity="0.5"/>
+    <path d="M-12 2 L-14 32 L14 32 L12 2 Q6 -2 0 -2 Q-6 -2 -12 2 Z" fill="#e879f9"/>
+    <!-- Lock -->
+    <rect x="-6" y="8" width="12" height="9" rx="3" fill="#fbbf24"/>
+    <path d="M-4 8 Q-4 3 0 3 Q4 3 4 8" stroke="#92400e" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Cat friend -->
+  <g transform="translate(430, 400)">
+    <ellipse cx="0" cy="28" rx="22" ry="16" fill="white" stroke="#f0d0e8" stroke-width="0.8"/>
+    <rect x="-22" y="-8" width="44" height="32" rx="16" fill="white" stroke="#f0d0e8" stroke-width="0.8"/>
+    <polygon points="-20,6  -24,-10  -8,2"  fill="white" stroke="#f0d0e8" stroke-width="0.8"/>
+    <polygon points=" 20,6   24,-10   8,2"  fill="white" stroke="#f0d0e8" stroke-width="0.8"/>
+    <polygon points="-17,5  -20,-5  -9,2"  fill="#fda4af"/>
+    <polygon points=" 17,5   20,-5   9,2"  fill="#fda4af"/>
+    <circle cx="-7" cy="8" r="4" fill="#1e1b4b"/>
+    <circle cx=" 7" cy="8" r="4" fill="#1e1b4b"/>
+    <circle cx="-5.5" cy="6.5" r="1.5" fill="white"/>
+    <circle cx=" 8.5" cy="6.5" r="1.5" fill="white"/>
+    <ellipse cx="0" cy="14" rx="2.5" ry="1.5" fill="#f9a8d4"/>
+    <line x1="3"  y1="13.5" x2="14" y2="11.5" stroke="#d1d5db" stroke-width="1"/>
+    <line x1="3"  y1="15"   x2="14" y2="17"   stroke="#d1d5db" stroke-width="1"/>
+    <line x1="-3" y1="13.5" x2="-14" y2="11.5" stroke="#d1d5db" stroke-width="1"/>
+    <line x1="-3" y1="15"   x2="-14" y2="17"   stroke="#d1d5db" stroke-width="1"/>
+    <ellipse cx="-13" cy="13" rx="5" ry="3" fill="#fda4af" opacity="0.4"/>
+    <ellipse cx=" 13" cy="13" rx="5" ry="3" fill="#fda4af" opacity="0.4"/>
+    <!-- Bow -->
+    <ellipse cx="-7" cy="-8" rx="9" ry="6" fill="#e879f9" transform="rotate(-18,-7,-8)"/>
+    <ellipse cx=" 7" cy="-8" rx="9" ry="6" fill="#e879f9" transform="rotate( 18, 7,-8)"/>
+    <ellipse cx="-4" cy="-9" rx="4"  ry="3" fill="#f0abfc" opacity="0.55" transform="rotate(-18,-4,-9)"/>
+    <ellipse cx=" 4" cy="-9" rx="4"  ry="3" fill="#f0abfc" opacity="0.55" transform="rotate( 18, 4,-9)"/>
+    <circle cx="0" cy="-8" r="4" fill="#c026d3"/>
+  </g>
+
+  <!-- Floating sparkles -->
+  <polygon points="750,140 750.8,142.5 753.5,142.5 751.4,144.2 752.2,146.7 750,145.1 747.8,146.7 748.6,144.2 746.5,142.5 749.2,142.5" fill="#fbbf24"/>
+  <polygon points="200,300 200.6,302 202.5,302 201.1,303.2 201.6,305.2 200,304 198.4,305.2 198.9,303.2 197.5,302 199.4,302" fill="#fbbf24"/>
+  <polygon points="370,170 370.5,172 372.5,172 371,173.2 371.5,175.2 370,174 368.5,175.2 369,173.2 367.5,172 369.5,172" fill="#c4b5fd"/>
+  <polygon points="1100,160 1100.6,162.2 1102.8,162.2 1101.1,163.5 1101.6,165.7 1100,164.3 1098.4,165.7 1098.9,163.5 1097.2,162.2 1099.4,162.2" fill="#f9a8d4"/>
+
+  <!-- HUD bar -->
+  <rect x="0" y="0" width="1280" height="50" fill="#1e1b4b" opacity="0.6"/>
+  <text x="20" y="33" font-family="Arial" font-size="22" fill="white">👸 1/10</text>
+  <text x="140" y="33" font-family="Arial" font-size="22" fill="white">🐱 1/10</text>
+
+  <!-- Title watermark -->
+  <text x="1260" y="710" font-family="Georgia,serif" font-size="18" fill="#9333ea" opacity="0.5" text-anchor="end" font-style="italic">maiste</text>
+</svg>
